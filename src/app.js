@@ -354,21 +354,26 @@ function confetti(x, y) {
     return {x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, w: 5 + Math.random() * 5, h: 3 + Math.random() * 4,
             r: Math.random() * 6.28, vr: (Math.random() - .5) * .4, c: colors[Math.floor(Math.random() * colors.length)], round: Math.random() < .3};
   });
-  let frame = 0;
-  (function tick() {
+  /* 時間ベースで動かす: 画面の更新が速いモニター(120Hz・144Hz など)でも、60Hz と同じ速さ・同じ長さ(約2秒)になる。
+     step は「60Hz の1コマを1とした経過量」。タブを切り替えて時間が飛んでも暴走しないよう上限を付ける */
+  let last = performance.now(), elapsed = 0;
+  const tick = (now) => {
+    const step = Math.min(3, (now - last) / (1000 / 60));
+    last = now;
+    elapsed += step;
     g.clearRect(0, 0, W, H);
-    frame++;
     pieces.forEach(p => {
-      p.vy += .28; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      p.vy += .28 * step; p.vx *= Math.pow(.99, step); p.x += p.vx * step; p.y += p.vy * step; p.r += p.vr * step;
       g.save();
-      g.globalAlpha = Math.max(0, 1 - frame / 120);
+      g.globalAlpha = Math.max(0, 1 - elapsed / 120);
       g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c;
       if (p.round) { g.beginPath(); g.arc(0, 0, p.w / 2, 0, 6.28); g.fill(); }
       else g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
       g.restore();
     });
-    if (frame < 120) requestAnimationFrame(tick); else cv.remove();
-  })();
+    if (elapsed < 120) requestAnimationFrame(tick); else cv.remove();
+  };
+  requestAnimationFrame(tick);
 }
 function quizAnswer(b) {
   const Q = SITE.quiz || {}, card = b.closest(".quiz"), msg = card.querySelector("#qmsg");
