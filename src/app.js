@@ -4,8 +4,8 @@ const SITE={
   phonetic:"[ˌnuːɐ̯ˈiːʁən]",
   initial:"",
   avatarImage:"./Home/nur.webp",
-  avatarSay:["ぬぁ～","ぬぅ～","ぬる～"], /* アイコンにマウスを乗せると、この中からランダムに吹き出しが出る */
-  tagline:"僕のいろいろが置かれてるよ",
+  avatarSay:["ぬぁ～","ぬぅ～","ぬる～"],
+  tagline:"袖振り合うも他生の縁",
   updated:"2026.11.30",
   about:{
     body:["バーチャルな超絶ゆったりまったり一般人","目元の名前アクセと髪にかかった北斗七星がトレードマーク？"],
