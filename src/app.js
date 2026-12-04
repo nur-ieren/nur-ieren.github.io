@@ -6,7 +6,7 @@ const SITE={
   avatarImage:"./Home/nur.webp",
   avatarSay:["ぬぁ～","ぬぅ～","ぬる～"],
   tagline:"袖振り合うも他生の縁",
-  updated:"2026.11.30",
+  updated:"2026.12.04",
   about:{
     body:["バーチャルな超絶ゆったりまったり一般人","目元の名前アクセと髪にかかった北斗七星がトレードマーク？"],
     now:["discordに生息しながら空いた時間でVRChatをしている"],
