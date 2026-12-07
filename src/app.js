@@ -6,7 +6,7 @@ const SITE={
   avatarImage:"./Home/nur.webp",
   avatarSay:["ぬぁ～","ぬぅ～","ぬる～"],
   tagline:"袖振り合うも他生の縁",
-  updated:"2026.12.04",
+  updated:"2026.12.07",
   about:{
     body:["バーチャルな超絶ゆったりまったり一般人","目元の名前アクセと髪にかかった北斗七星がトレードマーク？"],
     now:["discordに生息しながら空いた時間でVRChatをしている"],
@@ -14,7 +14,8 @@ const SITE={
   },
   works:[
     {id:"tool",title:".conv",description:"画像・音声・動画ファイルの拡張子変換を簡単に行います。",date:"2026",tags:["Windows","extension","streamline","python"],image:"",url:"https://github.com/vor-ges/.conv",status:"release",featured:true},
-    {id:"extension",title:"Altward",description:"ブラウザ上でURLのパス階層を1つ上に移動します。",date:"2026",tags:["browser","extension","streamline","javascript"],image:"",url:"https://github.com/nur-ieren/Altward",status:"release",featured:false},
+    {id:"tool",title:"adjust'eur",description:"Scene上での髪キメラ等の色合わせを支援します。",date:"2026",tags:["Windows","unity","color","c#"],image:"",url:"https://github.com/nur-ieren/adjust-eur",status:"work in progress",featured:false},
+	{id:"extension",title:"Altward",description:"ブラウザ上でURLのパス階層を1つ上に移動します。",date:"2026",tags:["browser","extension","streamline","javascript"],image:"",url:"https://github.com/nur-ieren/Altward",status:"release",featured:false},
 	  {id:"tool",title:"ArmatureSyncControl",description:"同素体アバター間のアーマチュア内のTransform値などの設定を揃えます。",date:"2026",tags:["Windows","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/ArmatureSyncControl",status:"release",featured:false},
 	  {id:"tool",title:"DropPin",description:"アバター割り当てを含むツールの利用を効率化します。",date:"2026",tags:["Windows","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/DropPin",status:"release",featured:true},
 	  {id:"tool",title:"ExRelinker",description:"アバター毎にフォルダ分けされたExpressionMenuを作るのに便利です。",date:"2026",tags:["Windows","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/ExRelinker",status:"release",featured:false},
@@ -24,7 +25,8 @@ const SITE={
 	  {id:"site",title:"nur-ieren.github.io",description:"当サイトのソースコードです。",date:"2026",tags:["site","html","css","javascript"],image:"",url:"https://github.com/nur-ieren/nur-ieren.github.io",status:"release",featured:true},
     {id:"tool",title:"Openlilavatarutils",description:"lilavatarutilsをアバタールート右クリックから簡単に開きます。",date:"2026",tags:["Windows","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/Openlilavatarutils",status:"never supported",featured:false},
 	  {id:"tool",title:"ProjectFolderHider",description:"不要なProjectタブ内のフォルダを非表示にします。",date:"2026",tags:["Windows","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/ProjectFolderHider",status:"release",featured:false},
-    {id:"software",title:"Transfontor",description:"選択したテキストのフォントを変換します。",date:"2026",tags:["Windows","streamline",".NET","c#"],image:"",url:"https://github.com/vor-ges/Transfontor",status:"release",featured:true},
+    {id:"tool",title:"Unilil",description:"liltoonを前提とするツール、ギミックを関連マテリアルにも対応させます。",date:"2026",tags:["Windows","unity","liltoon","c#"],image:"",url:"https://github.com/nur-ieren/Unilil",status:"work in progress",featured:false},
+	{id:"software",title:"Transfontor",description:"選択したテキストのフォントを変換します。",date:"2026",tags:["Windows","streamline",".NET","c#"],image:"",url:"https://github.com/vor-ges/Transfontor",status:"release",featured:true},
     {id:"apk",title:"Transfontor-for-Android",description:"TransfontorのAndroid版です。",date:"2026",tags:["Android","streamline",".NET","c#"],image:"",url:"https://github.com/vor-ges/Transfontor-for-Android",status:"release",featured:true},
     {id:"bot",title:"vrc-friend-bot",description:"フレンドの平均的なログイン時間を知るのに便利です。",date:"2026",tags:["discord","bot","vrchat","python"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot",status:"release",featured:true},
     {id:"bot",title:"vrc-friend-bot-rs",description:"vrc-friend-botのRust版です。",date:"2026",tags:["discord","bot","vrchat","rust"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot-rs",status:"work in progress",featured:false},
@@ -68,13 +70,13 @@ const SITE={
   peripheral:{
     blurb:"利用している周辺機器など。",
     entries:[
-      {title:"Mouse", body:["G402","買い替えるなら無線のG502 LIGHTSPEED。"], images:[{src:"", full:"", alt:"", caption:""}]},
-      {title:"Keyboard", body:["GLORIOUS GMMK 2 (96%) DE QWERTZ","ドイツ語配列のメカニカル。"], images:[{src:"./Peripheral/keyboard.webp", full:"", alt:"", caption:"ドイツの友達とおそろいで買った。"}]},
+      {title:"Mouse", body:["G402","6年前から使い続けている愛用マウス。\nサイドボタンの数に救われている。\n買い替えるなら無線のG502 LIGHTSPEED。"], images:[{src:"", full:"", alt:"G402。6年前から使い続けている愛用マウス。", caption:""}]},
+      {title:"Keyboard", body:["GLORIOUS GMMK 2 (96%) DE QWERTZ","ドイツ語配列のメカニカル。ドイツの友達とおそろいで買った。"], images:[{src:"./Peripheral/keyboard.webp", full:"", alt:"GLORIOUS GMMK 2。ドイツ語配列のメカニカル。", caption:""}]},
       {title:"Sub Keyboard", body:["GoForty Ortho","論理配列や自作キーボード界隈に興味を持ったきっかけの一つ。"], images:[{src:"./Peripheral/Go-Forty.webp",full:"",caption:"26年の正月に買ったGoForty Orthoの写真。"}]},
-      {title:"Mic", body:["Yeti Nano","安定した音質をお届け。"], images:[{src:"", full:"", alt:"", caption:""}]},
-      {title:"Head Mount Display", body:["Pico 4","Quest 2から移行。安定して通電しないので買い替えを検討している。"], images:[{src:"./Peripheral/vrchat-hmd-trackers-2.webp",full:"",caption:"Pico 4が届いたときの写真。"}]},
-      {title:"Full Body Tracker", body:["Pico Motion Tracker","動作にはある程度満足している。\n他のトラッカーも気になっている。"], images:[{src:"./Peripheral/vrchat-hmd-trackers.webp", full:"", alt:"", caption:"Quest2だった頃と、先に買っておいたPico Motion Tracker。"}]},
-      {title:"Beatmania Controller", body:["Phoenix wan","専コン → Rainbow Portable 2 → NRC-500 → Phoenix wanの順で乗り換えてきた。"], images:[{src:"./Peripheral/iidx-controller.webp", full:"", alt:"", caption:"三和+D2MV-01-1C3を使用している。"}]}
+      {title:"Mic", body:["Yeti Nano","安定した音質をお届け。\nよくWeb面接でネタにされたりする。"], images:[{src:"", full:"", alt:"Yeti Nano。", caption:""}]},
+      {title:"Head Mount Display", body:["Pico 4","Quest 2から移行。コントローラーが安定して通電しないので買い替えを検討している。"], images:[{src:"./Peripheral/vrchat-hmd-trackers-2.webp",full:"",alt:"Pico 4。Quest 2から移行。",caption:"Pico 4が届いたときの写真。"}]},
+      {title:"Full Body Tracker", body:["Pico Motion Tracker","動作にはある程度満足している。\n他のトラッカーも気になっている。"], images:[{src:"./Peripheral/vrchat-hmd-trackers.webp", full:"", alt:"Pico Motion Tracker。動作にはある程度満足しているが、他のトラッカーも気になっている。", caption:"Quest2だった頃と、先に買っておいたPico Motion Tracker。"}]},
+      {title:"Beatmania Controller", body:["Phoenix wan","専コン → Rainbow Portable 2 → NRC-500 → Phoenix wanの順で乗り換えてきた。\n三和+D2MV-01-1C3を使用している。"], images:[{src:"./Peripheral/iidx-controller.webp", full:"", alt:"Phoenix wan。もう乗り換えることはさすがにない。", caption:""}]}
     ]
   },
   /* Quiz: ホームのDiscoveryに出る由来クイズ。choicesの中でanswerと同じものが正解(押すと紙吹雪)。
