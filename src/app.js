@@ -6,7 +6,7 @@ const SITE={
   avatarImage:"./Home/nur.webp",
   avatarSay:["ぬぁ～","ぬぅ～","ぬる～"],
   tagline:"袖振り合うも他生の縁",
-  updated:"2026.12.08",
+  updated:"2026.12.11",
   about:{
     body:["バーチャルな超絶ゆったりまったり一般人","目元の名前アクセと髪にかかった北斗七星がトレードマーク？"],
     now:["discordに生息しながら空いた時間でVRChatをしている"],
@@ -30,7 +30,7 @@ const SITE={
     {id:"tool",title:"Unilil",description:"liltoonを前提とするツール、ギミックを関連マテリアルにも対応させます。",date:"2026",tags:["VRChat","unity","liltoon","c#"],image:"",url:"https://github.com/nur-ieren/Unilil",status:"work in progress",featured:false},
     {id:"bot",title:"vrc-friend-bot",description:"フレンドの平均的なログイン時間を知るのに便利です。",date:"2026",tags:["discord","bot","VRChat","python"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot",status:"release",featured:true},
     {id:"bot",title:"vrc-friend-bot-rs",description:"vrc-friend-botのRust版です。",date:"2026",tags:["discord","bot","VRChat","rust"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot-rs",status:"work in progress",featured:false},
-    {id:"software",title:"VRCollapse",description:"SteamVR起動中のVRChatウィンドウサイズを制御します。",date:"2026",tags:["Windows","VRChat",".NET","c#"],image:"",url:"https://github.com/vor-ges/VRCollapse",status:"release",featured:true}
+    {id:"software",title:"VRCollapse",description:"SteamVR起動中のVRChatウィンドウサイズを制御します。",date:"2026",tags:["Windows","VRChat",".NET","c#"],image:"",url:"https://github.com/vor-ges/VRCollapse",status:"under maintenance",featured:true}
   ],
   /* カードの不透明度。1=不透明、0=完全に透明。一括で変わる。 */
   cardOpacity:0.5,
