@@ -14,7 +14,7 @@ const SITE={
   },
   works:[
     {id:"tool",title:".conv",description:"画像・音声・動画ファイルの拡張子変換を簡単に行います。",date:"2026",tags:["Explorer","extension","streamline","python"],image:"",url:"https://github.com/vor-ges/.conv",status:"release",featured:true},
-    {id:"tool",title:"adjust'eur",description:"Scene上での髪キメラ等の色合わせを支援します。",date:"2026",tags:["VRChat","unity","color","c#"],image:"",url:"https://github.com/nur-ieren/adjust-eur",status:"work in progress",featured:false},
+    {id:"tool",title:"adjust'eur",description:"Scene上での髪キメラ等の色合わせを支援します。",date:"2026",tags:["VRChat","unity","color","c#"],image:"",url:"https://github.com/nur-ieren/adjust-eur",status:"release",featured:false},
     {id:"extension",title:"Altward",description:"ブラウザ上でURLのパス階層を1つ上に移動します。",date:"2026",tags:["browser","streamline","javascript"],image:"",url:"https://github.com/vor-ges/Altward",status:"release",featured:false},
 	  {id:"tool",title:"Armatch",description:"同素体アバター間のアーマチュア内のTransform値などの設定を揃えます。",date:"2026",tags:["VRChat","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/Armatch",status:"release",featured:false},
     {id:"tool",title:"Defaulter",description:"アバター内の全ControllerのWriteDefaultsを一括統一します。",date:"2026",tags:["VRChat","unity","streamline","c#"],image:"",url:"https://github.com/nur-ieren/Defaulter",status:"release",featured:false},
@@ -30,7 +30,7 @@ const SITE={
     {id:"tool",title:"Unilil",description:"liltoonを前提とするツール、ギミックを関連マテリアルにも対応させます。",date:"2026",tags:["VRChat","unity","liltoon","c#"],image:"",url:"https://github.com/nur-ieren/Unilil",status:"work in progress",featured:false},
     {id:"bot",title:"vrc-friend-bot",description:"フレンドの平均的なログイン時間を知るのに便利です。",date:"2026",tags:["discord","bot","VRChat","python"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot",status:"release",featured:true},
     {id:"bot",title:"vrc-friend-bot-rs",description:"vrc-friend-botのRust版です。",date:"2026",tags:["discord","bot","VRChat","rust"],image:"",url:"https://github.com/vor-ges/vrc-friend-bot-rs",status:"work in progress",featured:false},
-    {id:"software",title:"VRCollapse",description:"SteamVR起動中のVRChatウィンドウサイズを制御します。",date:"2026",tags:["Windows","VRChat",".NET","c#"],image:"",url:"https://github.com/vor-ges/VRCollapse",status:"under maintenance",featured:true}
+    {id:"software",title:"VRCollapse",description:"SteamVR起動中のVRChatウィンドウサイズを制御します。",date:"2026",tags:["Windows","VRChat",".NET","c#"],image:"",url:"https://github.com/vor-ges/VRCollapse",status:"release",featured:true}
   ],
   /* カードの不透明度。1=不透明、0=完全に透明。一括で変わる。 */
   cardOpacity:0.5,
