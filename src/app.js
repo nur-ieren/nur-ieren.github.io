@@ -9,8 +9,9 @@ const SITE={
   updated:"2026.12.14",
   about:{
     body:["バーチャルな超絶ゆったりまったり一般人","目元の名前アクセと髪にかかった北斗七星がトレードマーク？"],
-    now:["生態：discordに生息しつつVRChatにもたまに顔を出す程度\n学問：専攻英語学、副専攻言語学の知見を元にドイツ語・韓国語・トルコ語・ギリシャ語・ラテン語などいろんな言語を触りながら気分でコーディング？\n改変：ベージュ色を基調としつつ各改変ごとに雰囲気を変えている"],
-    timeline:[{date:"2026.10.19",text:"このサイトを作り始める"}]
+    now:["生態：discordに生息しつつVRChatにもたまに顔を出す程度","学問：専攻英語学、副専攻言語学の知見を元にドイツ語・韓国語・トルコ語・ギリシャ語・ラテン語などいろんな言語を触りながら気分でコーディング？","改変：ベージュ色を基調としつつ各改変ごとに雰囲気を変えている"],
+    timeline:[{date:"2026.10.19",text:"当サイト設立"},
+			  {date:"2024.9.22",text:"VRChatアカウント作成"}]
   },
   works:[
     {id:"tool",title:".conv",description:"画像・音声・動画ファイルの拡張子変換を簡単に行います。",date:"2026",tags:["Explorer","extension","streamline","python"],image:"",url:"https://github.com/vor-ges/.conv",status:"release",featured:true},
